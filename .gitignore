@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+*_secret*
+*_credentials*
+
+# Presentation (local only)
+slides.html
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
